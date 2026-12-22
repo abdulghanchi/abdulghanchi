@@ -27,7 +27,7 @@ I'm a first-year engineering student at McMaster University, heading into electr
 </tr>
 </table>
 
-## Tools I use
+## Tools
 
 <picture>
 <source media="(max-width: 600px)" srcset="images/tools-row-phone.svg">
