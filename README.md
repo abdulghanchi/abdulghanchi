@@ -29,4 +29,7 @@ I'm a first-year engineering student at McMaster University, heading into electr
 
 ## Tools I use
 
-Java, Python, C++, JavaScript, MATLAB, ROS, Git and Autodesk Inventor
+<picture>
+<source media="(max-width: 600px)" srcset="images/tools-phone.svg">
+<img src="images/tools.svg" width="100%" alt="Python: Robot navigation, warehouse store; Java: FIRST Robotics, SumoBot; C++: RoboMaster autonomy; JavaScript: EV range simulator; ROS: Connecting robot software; MATLAB: Engineering math; Inventor: 3D modelling and CAD; Git: Version control for my projects">
+</picture>
