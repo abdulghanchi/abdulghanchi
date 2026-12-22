@@ -4,9 +4,9 @@
 
 <sub>That's my RoboMaster navigation agent driving through my first name. It can only see 2.5 metres around itself.</sub>
 
-I'm a first-year engineering student at McMaster University, heading into electrical and computer engineering. I write software that helps robots find their own way.
+I'm a first-year engineering student at McMaster University, heading into electrical and computer engineering. I like building things that work in the real world, from robot navigation to electric vehicle simulations.
 
-**I'm looking for a summer 2027 co-op** (May to August) in software, robotics or embedded systems. Reach me at **abdulghanchi48@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/abdul-ghanchi-b11b5232a).
+**I'm looking for a summer 2027 co-op** (May to August) in software, robotics or embedded systems. Reach me at **abdulghanchi48@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/abdul-ghanchi).
 
 ## Projects
 
