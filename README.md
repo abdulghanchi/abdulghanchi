@@ -13,8 +13,8 @@ I'm a first-year engineering student at McMaster University, heading into electr
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/abdulghanchi/robomaster-autonomy-application"><img src="images/arena.svg" width="100%" alt="The route my navigation agent drove around obstacles to its goal"></a>
-<h3><a href="https://github.com/abdulghanchi/robomaster-autonomy-application">RoboMaster navigation agent</a></h3>
+<a href="https://github.com/abdulghanchi/robomaster-autonomy-project"><img src="images/arena-teal.svg" width="100%" alt="The route my navigation agent drove around obstacles to its goal"></a>
+<h3><a href="https://github.com/abdulghanchi/robomaster-autonomy-project">RoboMaster navigation agent</a></h3>
 <p>Maps a field it has never seen, plans a route with A* and replans when walls appear or vanish. Reached the goal in all 12 public test scenarios with no collisions.</p>
 <p><b>Python</b></p>
 </td>
