@@ -27,12 +27,6 @@ I'm a first-year engineering student at McMaster University, heading into electr
 </tr>
 </table>
 
-## Robotics teams
-
-- **McMaster RoboMaster**, autonomy software developer: navigation in C++ and ROS
-- **McMaster SumoBot**, software developer: Java control logic for an autonomous sumo robot
-- **FIRST Robotics Team 4992**, lead programmer, 2022 to 2024: led a 15-person software team and won the 2023 FIRST Ontario Provincial Championship with teams 2056 and 2200
-
 ## Tools I use
 
 Java, Python, C++, JavaScript, MATLAB, ROS, Git and Autodesk Inventor
