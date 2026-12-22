@@ -1,6 +1,6 @@
 # Abdul Ghanchi
 
-<img src="images/maze.svg" width="100%" alt="A robot driving through a maze made of the letters A, B, D, U, L">
+<img src="images/name-teal.svg" width="100%" alt="A robot driving through a maze made of the letters A, B, D, U, L">
 
 <sub>That's my RoboMaster navigation agent driving through my first name. It can only see 2.5 metres around itself.</sub>
 
