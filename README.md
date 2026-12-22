@@ -30,6 +30,6 @@ I'm a first-year engineering student at McMaster University, heading into electr
 ## Tools I use
 
 <picture>
-<source media="(max-width: 600px)" srcset="images/tools-phone.svg">
-<img src="images/tools.svg" width="100%" alt="Python: Robot navigation, warehouse store; Java: FIRST Robotics, SumoBot; C++: RoboMaster autonomy; JavaScript: EV range simulator; ROS: Connecting robot software; MATLAB: Engineering math; Inventor: 3D modelling and CAD; Git: Version control for my projects">
+<source media="(max-width: 600px)" srcset="images/tools-row-phone.svg">
+<img src="images/tools-row.svg" width="100%" alt="Python for robot navigation and the warehouse store; Java for FIRST Robotics and SumoBot; C++ for RoboMaster autonomy; JavaScript for the EV range simulator; ROS for connecting robot software; MATLAB for engineering math; Inventor for 3D modelling and CAD; Git for version control for my projects">
 </picture>
