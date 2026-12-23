@@ -12,13 +12,19 @@ I'm a first-year engineering student at McMaster University, heading into electr
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+<a href="https://github.com/abdulghanchi/club-dues"><img src="images/club-dues.png" width="100%" alt="The Club Dues dashboard showing money collected, money owed and each charge's status"></a>
+<h3><a href="https://github.com/abdulghanchi/club-dues">Club Dues</a></h3>
+<p>Tracks which club members have paid, partly paid or still owe. If the same payment event arrives twice, it only counts once. Stripe checkout in test mode is next.</p>
+<p><b>JavaScript, Node.js, SQLite</b></p>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/abdulghanchi/robomaster-autonomy-project"><img src="images/arena-teal.svg" width="100%" alt="The route my navigation agent drove around obstacles to its goal"></a>
 <h3><a href="https://github.com/abdulghanchi/robomaster-autonomy-project">RoboMaster navigation agent</a></h3>
 <p>Maps a field it has never seen, plans a route with A* and replans when walls appear or vanish. Reached the goal in all 12 public test scenarios with no collisions.</p>
 <p><b>Python</b></p>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://energy-range-simulator.vercel.app"><img src="images/simulator.png" width="100%" alt="The range simulator showing speed, power and battery charts"></a>
 <h3><a href="https://github.com/abdulghanchi/energy-range-simulator">Electric vehicle range simulator</a></h3>
 <p>Works out how far a race car or solar car can go on one battery, and which improvement buys the most range. <a href="https://energy-range-simulator.vercel.app">Try it live</a>.</p>
